@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You 🌙</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f0f14, #1a1a25, #101018);
+    color: #ddd;
+    overflow-x: hidden;
+}
+
+/* 🌌 floating hints */
+.floating span {
+    position: absolute;
+    color: rgba(255,255,255,0.07);
+    font-size: 14px;
+    animation: float 16s ease-in-out infinite;
+}
+
+.floating span:nth-child(1) { top: 10%; left: 20%; }
+.floating span:nth-child(2) { top: 70%; left: 10%; }
+.floating span:nth-child(3) { top: 50%; left: 80%; }
+.floating span:nth-child(4) { top: 30%; left: 60%; }
+.floating span:nth-child(5) { top: 80%; left: 50%; }
+.floating span:nth-child(6) { top: 15%; left: 75%; }
+
+@keyframes float {
+    0% { transform: translateY(0px); opacity: 0.1; }
+    50% { transform: translateY(-30px); opacity: 0.25; }
+    100% { transform: translateY(0px); opacity: 0.1; }
+}
+
+/* 🔐 login */
+.center {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.box {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(12px);
+    padding: 40px;
+    border-radius: 20px;
+    width: 320px;
+    box-shadow: 0 0 40px rgba(0,0,0,0.6);
+    animation: fadeIn 2s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-50px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+input {
+    margin-top: 20px;
+    padding: 10px;
+    width: 80%;
+    border: none;
+    border-radius: 10px;
+    text-align: center;
+    background: #1e1e2a;
+    color: white;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    background: #6c63ff;
+    color: white;
+    cursor: pointer;
+}
+
+/* 💬 turn screen */
+#turnScreen {
+    display: none;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* 💌 letter */
+#letter {
+    display: none;
+    padding: 60px 20px;
+    max-width: 850px;
+    margin: auto;
+    line-height: 1.9;
+}
+
+h2 {
+    text-align: center;
+    color: white;
+    font-weight: 400;
+}
+
+p {
+    margin-bottom: 25px;
+    color: #cfcfcf;
+    font-size: 15px;
+}
+
+.end {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 18px;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🌌 background -->
+<div class="floating">
+    <span>27</span>
+    <span>5</span>
+    <span>2010</span>
+    <span>you know this</span>
+    <span>since then</span>
+    <span>hint?</span>
+</div>
+
+<!-- 🔐 LOGIN -->
+<div class="center" id="login">
+    <div class="box">
+        <h2>hey… 🌙</h2>
+        <p>if it’s really you, you’ll know the password</p>
+
+        <input type="password" id="pass" placeholder="a memory…">
+        <br>
+        <button onclick="check()">open it</button>
+    </div>
+</div>
+
+<!-- 💬 TURN MESSAGE -->
+<div class="center" id="turnScreen">
+    <div class="box">
+        <p>
+            so i actually made this for you because in recent days you made me feel special...<br><br>
+            so now its my turn.
+        </p>
+
+        <button onclick="showLetter()">wanna see?</button>
+    </div>
+</div>
+
+<!-- 💌 LETTER -->
+<div id="letter">
+
+<h2>for you… 💌</h2>
+
+<p>
+Eversince I heard your voice for the first time in academy.. mien sochta tha “why” . like mien reason talash krna chahta tha ky “why do I love you”. But aima apny mughy sikhaya ky pyar krny ky liye reasons nahi chuhiye hoti hien, bss ek sahi insaan chuhiye hota hy and mery liye wo ap ho. Apny mughy mukammal kiya hy, meri life ka jo missing piece tha ap ap thi. 
+</p>
+
+<p>
+mien kabhi bhi imagine nhi kr skta tha ky ap jesi koi lrki exist bhi krti hogi. You are simply the best.ap kabhi mera sath nhi chorti hien, kabhi bhi naraz nhi hoti, and jitna ho sky utna meri baat manti hien. Jis trah ap mughy sambhalti hien uss trah koi bhi nhi kr skta.
+</p>
+
+<p>
+abhi recently mein jb naraz hua tha apsy toh apny kuch aesa kiya jo mien bilkul expect nhi kr rha tha, wo kya cheez hy mughy khud bhi nhi pta. But jitna mughy smgh aya hy wo ye tha ky aesa lg rha tha ky ap beshk khud naraz ho jao gi but pehly mera mood saii krien gi, mughy bohttttt special feel ho rha tha. Like agr ap mery sath hoti toh pkka ap mughy itny zorr sy hugg kr ky rkhti ky ufff. Usky baad apny mughy jis trah morally support kiya it was truly admirable, mughy aansu aarhy hty ky meny aesa wesa kiyonkiya and apny jo mssgs kiye unsy foran mien saii hogya tha
+</p>
+
+<p>
+meri Zindagi ka best decision ap ho, and mughy kabhi iss pr regret nhi hoga. Ye jo feeling hy ye mien words mien express nhi kr skta but agr mein kahun ky mien dil hun or ap uss dil ki arteries toh ye bilkul sch hoga. Mien apki wja sy hi itna khsh hochuka hun real meaning mien. Pehly sirf munn pr dikhata tha ky khush hun and andr sy nhi tha, mery pas koi bhi nhi tha jisky saamny ya jisky liye apna ansu istamal krun. But ap ho. 
+</p>
+
+<p>
+hr koii perfect nhi hota, ap shyd sb sy zada khoobsoorat na ho (mery liye ho yrr ap neeyat khrab kr deti hien meri, baki koi nhi kr paii) but ap andr sy khoobsurat ho, dil sy, rooh sy but sirf or sirf mery liye. Ap meri tareef beshk sirf “cute” ya “mashallah pyary lg rhy ho” bool kr kehti hien but mughy feel hota hy ky apky emotions kya hien and mien bohttttttttt khush hota hun januuuu.
+</p>
+
+<p>
+ap both different hien yr, like bohtt, mery liye ap apni ego ki maa bhen ek kr ky mughy mnati hien beshk apko pta ho ky mien dramy kr rha etc. mery liye ap itna zada time niklati hien, ek ek cheez chotiiii si chotii cheez bhi mughy inform krti hien and mugh pr itna focus krti hien ky apko online hi pta chl gya ky mien ro rha hun, like ye hr koii nahi smgh pata hy and online toh bilul bhi nhi, but ap smgh gyi cuz ap dil sy mughy chahti hien and mien phir rony lga ye sb kuch likhty likhty sorry 😭. Ap mery liye kya kuch kr skti hien iska mughy idea hy but mien apko kabhi krny hi nhi dun ga. Apny parents ky aagy apka stand end time tk lunn ga jb tk hmari inshallah shadi nhi hojai gi or usky baad bhi puri Zindagi apky sath hun ga apka sath dun ga. Kabhi hath nhi chorun ga cuz meri aima sb sy sweet hy sirf mery liye. Ap mery liye itni achi ho ky jb apko allah hafiz keh kr sota toh both sakoon sy neend aati hy, itni achi ho ky namaz ky baad pehly mien dua nhi krta tha itni but ab krta hun or topic sirf ap hoti ho. 
+</p>
+
+<p>
+apko idk kya lgta hy but mery liye ap ek gift ho, sb sy qeemti gift, aesa gift jisky badly mien may apna aap, apni Zindagi, apny rights, apna sb kuch apko dy skta hun. Aesi hi rehna kabhi mt badalna, mughy bohtt pyari, khoobsurat, achi, lgti ho issi trah. I love you mommy. Ap mera sb kuch hoooo. Thankyou for being with mee
+</p>
+
+<p class="end">
+I love you ❤️<br>
+ap mera sb kuch hoooo
+</p>
+
+</div>
+
+<script>
+function check() {
+    let p = document.getElementById("pass").value;
+
+    if(p === "2752010") {
+        document.getElementById("login").style.display = "none";
+        document.getElementById("turnScreen").style.display = "flex";
+    } else {
+        alert("hmm… that doesn’t feel right :( ");
+    }
+}
+
+function showLetter() {
+    document.getElementById("turnScreen").style.display = "none";
+    document.getElementById("letter").style.display = "block";
+}
+</script>
+
+</body>
+</html>
